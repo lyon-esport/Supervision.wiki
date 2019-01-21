@@ -1,0 +1,118 @@
+# This tool uses :
+
+* [Flask](http://flask.pocoo.org/) - Web framework
+* [Jinja2](http://jinja.pocoo.org/) - Template engine
+* [Bulma](https://bulma.io/) - CSS framework
+* [PyZMQ](http://zguide.zeromq.org/py:all) - Python bindings for ØMQ
+* [Requests](http://docs.python-requests.org/) - HTTP library for Python
+
+# Requirements
+
+#### Server Python
+*  Linux
+*  Python 3.6 or newer
+
+#### Client Python
+*  Python 3.6 or newer
+
+# Install
+
+Download or clone –> https://github.com/lyon-esport/Supervision.git
+
+Extract the Supervision files
+
+#### Server Python
+1. Open a terminal in Server folder
+
+2. Install the requirements: `pip install -r requirements.txt`
+
+3. Create the database `py setup.py` for generate the database (database.sqlite will appear)
+
+4. Edit `config/server.json` with the good setting
+
+#### Client Python
+1. Open a terminal in Client folder
+
+2. Install the requirements: `pip install -r requirements.txt`
+
+3. Edit `clientZMQ.json` with the good setting
+
+# Start the application
+
+#### Server Python
+
+1. Open a terminal in Server folder and set the environment variable FLASK_APP
+
+    Windows : `set FLASK_APP=server.py`
+
+    Linux   : `export FLASK_APP=server.py`
+
+2. Start the server with: `flask run --host=0.0.0.0` or `python -m flask run --host=0.0.0.0`
+
+3. Access to the server on `http:myIPAdress:5000/` **-> replace myIPAdress by your IP address** 
+
+#### Client Python
+
+1. Open a terminal in Client folder
+
+2. Start the client with `py client.py`
+
+# Usage guide
+
+#### Start a test
+
+1. Standard test
+
+    The probe will start a test and will give you the ping/jitter/packet loss/mos. standard test target can be anything (phone, laptop, server etc...) you just need to put the IP of the device
+
+2. Speedtest
+
+    The probe will start a test and will give you the download and the upload. Speedtest target is an iPerf server you need to put the IP and the Port of the iPerf server you can add iPerf options
+
+3. Autotest
+
+    If checked, the probe will repeat a test each X seconds and will send the result to InfluxDB else the probe will do one test and will save it in the local database
+
+4. Comment
+
+    You can write what you want, this field is often used to write a comment about the test performed
+
+#### Add a server
+
+If you want to save time, you can save `Standard test` and `Speedtest` server.
+
+#### See and manage your test
+
+You have two type of test : `test` and `autotest`
+
+`test` will be saved in a local database (sqlite) and will be visible on archive page
+
+`autotest` will be saved in InfluxDB database
+
+## HTTP request InfluxDB
+
+#### For standard test
+
+packet number-> `packet_number,probe=<probe_name> value=<packet_number>`
+
+packet timeout-> `packet_timeout,probe=<probe_name> value=<packet_timeout>`
+
+ping -> `ping,probe=<probe_name> min=<min_ping>, max=<max_ping>, avg=<average_ping>`
+
+jitter -> `jitter,probe=<probe_name> value=<jitter_value>`
+
+packet_loss -> `packet_loss,probe=<probe_name> number=<pack_loss_number>, percent=<packet_loss_percent>`
+
+mos -> `mos,probe=<probe_name> value=<mos_value>`
+
+#### For speedtest
+
+download -> `download,probe=<probe_name> min=<min_download>, max=<max_download>, avg=<average_download>`
+
+upload -> `upload,probe=<probe_name> min=<min_upload>, max=<max_upload>, avg=<average_upload>`
+
+speedtest option-> `speedtest_option,probe=<probe_name> value=<speedtest_option>`
+
+#### For standard test and speedtest
+
+comment -> `comment,probe=<probe_name> value=<test_comment>`

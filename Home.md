@@ -124,6 +124,9 @@ Copyright © Lyon e-Sport, 2018
 Contributor(s):
 
 -Ortega Ludovic - ludovic.ortega@lyon-esport.fr
+
 -Barbou Théo - 
+
 -Dupessy Clément - clement07131@hotmail.fr
+
 -Julian Marty - julian.marty83@gmail.com

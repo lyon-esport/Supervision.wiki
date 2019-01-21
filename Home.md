@@ -116,3 +116,14 @@ speedtest option-> `speedtest_option,probe=<probe_name> value=<speedtest_option>
 #### For standard test and speedtest
 
 comment -> `comment,probe=<probe_name> value=<test_comment>`
+
+# Credits
+
+Copyright © Lyon e-Sport, 2018
+
+Contributor(s):
+
+-Ortega Ludovic - ludovic.ortega@lyon-esport.fr
+-Barbou Théo - 
+-Dupessy Clément - clement07131@hotmail.fr
+-Julian Marty - julian.marty83@gmail.com

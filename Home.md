@@ -1,4 +1,4 @@
-The goal of this project is to start tests (ping/jitter/packet loss/mos/download/upload) from a client (can be everything as long as it meets requirements) to a target for monitor networks between the client and the target.
+The goal of this project is to start tests (ping/jitter/packet loss/mos/download/upload) from a client (can be everything as long as it meets requirements) to a target to monitor networks between the client and the target.
 
 ![Application_example.png](https://i.imgur.com/bzOrcxy.png)
 
@@ -30,7 +30,7 @@ Extract the Supervision files
 
 2. Install the requirements: `pip install -r requirements.txt`
 
-3. Create the database `py setup.py` for generate the database (database.sqlite will appear)
+3. Create the database `py setup.py` to generate the database (database.sqlite will appear)
 
 4. Edit `config/server.json` with the good setting
 

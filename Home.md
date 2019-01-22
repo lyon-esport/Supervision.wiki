@@ -56,7 +56,7 @@ Extract the Supervision files
 
 1. Open a terminal in Client folder
 
-2. Start the client with `py client.py`
+2. Start the client with `python3 client.py`
 
 # Usage guide
 

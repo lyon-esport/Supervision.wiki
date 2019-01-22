@@ -4,11 +4,12 @@ The goal of this project is to start tests (ping/jitter/packet loss/mos/download
 
 # This tool uses :
 
-* [Flask](http://flask.pocoo.org/) - Web framework
+* [Flask](http://flask.pocoo.org/) - Web microframework
+* [Gunicorn](https://gunicorn.org/) - WSGI HTTP Server for UNIX
 * [Jinja2](http://jinja.pocoo.org/) - Template engine
 * [Bulma](https://bulma.io/) - CSS framework
 * [PyZMQ](http://zguide.zeromq.org/py:all) - Python bindings for ØMQ
-* [Requests](http://docs.python-requests.org/) - HTTP library for Python
+* [Requests](http://docs.python-requests.org/) - HTTP library
 
 # Requirements
 
@@ -30,7 +31,7 @@ Extract the Supervision files
 
 2. Install the requirements: `pip install -r requirements.txt`
 
-3. Create the database `py setup.py` to generate the database (database.sqlite will appear)
+3. Create the database `python3 setup.py` to generate the database (database.sqlite will appear)
 
 4. Edit `config/server.json` with the right settings
 
@@ -45,15 +46,11 @@ Extract the Supervision files
 
 #### Server Python
 
-1. Open a terminal in Server folder and set the environment variable FLASK_APP
+1. Open a terminal in Server folder
 
-    Windows : `set FLASK_APP=server.py`
+2. Start the server with: `gunicorn  --bind 0.0.0.0:80`
 
-    Linux   : `export FLASK_APP=server.py`
-
-2. Start the server with: `flask run --host=0.0.0.0` or `python -m flask run --host=0.0.0.0`
-
-3. Access to the server on `http:myIPAdress:5000/` **-> replace myIPAdress by your IP address** 
+2. Access to the server on `http:myIPAdress:5000/` **-> replace myIPAdress by your IP address** 
 
 #### Client Python
 

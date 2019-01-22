@@ -1,3 +1,5 @@
+The goal of this project is to start tests (ping/jitter/packet loss/mos/download/upload) from a client (can be everything as long as it meets requirements) to a target for monitor networks between the client and the target.
+
 # This tool uses :
 
 * [Flask](http://flask.pocoo.org/) - Web framework

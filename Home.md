@@ -117,6 +117,12 @@ speedtest option-> `speedtest_option,probe=<probe_name> value=<speedtest_option>
 
 comment -> `comment,probe=<probe_name> value=<test_comment>`
 
+# Licence
+
+The code is under CeCILL license.
+
+You can find all details here: http://www.cecill.info/licences/Licence_CeCILL_V2.1-en.html
+
 # Credits
 
 Copyright © Lyon e-Sport, 2018

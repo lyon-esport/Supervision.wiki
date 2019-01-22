@@ -131,7 +131,7 @@ Contributor(s):
 
 -Ortega Ludovic - ludovic.ortega@lyon-esport.fr
 
--Barbou Théo - 
+-Barbou Théo - theobarbou@gmail.com
 
 -Dupessy Clément - clement07131@hotmail.fr
 

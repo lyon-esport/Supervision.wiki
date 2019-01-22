@@ -32,14 +32,14 @@ Extract the Supervision files
 
 3. Create the database `py setup.py` to generate the database (database.sqlite will appear)
 
-4. Edit `config/server.json` with the good setting
+4. Edit `config/server.json` with the right setting
 
 #### Client Python
 1. Open a terminal in Client folder
 
 2. Install the requirements: `pip install -r requirements.txt`
 
-3. Edit `clientZMQ.json` with the good setting
+3. Edit `clientZMQ.json` with the right setting
 
 # Start the application
 

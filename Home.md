@@ -50,7 +50,7 @@ Extract the Supervision files
 
 2. Start the server with: `gunicorn  --bind 0.0.0.0:80`
 
-2. Access to the server on `http:myIPAdress:5000/` **-> replace myIPAdress by your IP address** 
+2. Access to the server on `http:myIPAdress:80/` **-> replace myIPAdress by your IP address** 
 
 #### Client Python
 

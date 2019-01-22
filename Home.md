@@ -61,7 +61,7 @@ Extract the Supervision files
 
 # Usage guide
 
-#### Start a test
+#### Index (Start a test)
 
 1. Standard test
 
@@ -79,17 +79,21 @@ Extract the Supervision files
 
     You can write what you want, this field is often used to write a comment about the test performed
 
-#### Add a server
+#### Setting (Add/edit/delete a server)
 
 If you want to save time, you can save `Standard test` and `Speedtest` server.
 
-#### See and manage your test
+#### Archive (See and manage your test)
 
 You have two type of test : `test` and `autotest`
 
 `test` will be saved in a local database (sqlite) and will be visible on archive page
 
 `autotest` will be saved in InfluxDB database
+
+#### Autotest (Delete autotest)
+
+You can see all autotest launched and you stop them.
 
 ## HTTP request InfluxDB
 
